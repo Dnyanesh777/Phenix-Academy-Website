@@ -1,0 +1,374 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --background: #222831;
+  --foreground: #EEEEEE;
+  --card: #393E46;
+  --card-foreground: #EEEEEE;
+  --popover: #393E46;
+  --popover-foreground: #EEEEEE;
+  --primary: #00ADB5;
+  --primary-foreground: #222831;
+  --secondary: #393E46;
+  --secondary-foreground: #EEEEEE;
+  --muted: #2F343D;
+  --muted-foreground: #CCCCCC;
+  --accent: #00ADB5;
+  --accent-foreground: #222831;
+  --destructive: #FF4D6D;
+  --destructive-foreground: #ffffff;
+  --border: rgba(0, 173, 181, 0.2);
+  --input: transparent;
+  --input-background: #393E46;
+  --switch-background: #00ADB5;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #00ADB5;
+  --chart-1: #00ADB5;
+  --chart-2: #393E46;
+  --chart-3: #178F96;
+  --chart-4: #4ECBC8;
+  --chart-5: #78D4D1;
+  --radius: 0.75rem;
+  --sidebar: #393E46;
+  --sidebar-foreground: #EEEEEE;
+  --sidebar-primary: #00ADB5;
+  --sidebar-primary-foreground: #222831;
+  --sidebar-accent: #222831;
+  --sidebar-accent-foreground: #EEEEEE;
+  --sidebar-border: #2A303A;
+  --sidebar-ring: #00ADB5;
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  .bg-white {
+    background-color: #EEEEEE !important;
+  }
+
+  .bg-sky-50 {
+    background-color: #EEEEEE !important;
+  }
+
+  .bg-sky-100 {
+    background-color: #D9D9D9 !important;
+  }
+
+  .border-gray-200 {
+    border-color: rgba(255, 255, 255, 0.15) !important;
+  }
+
+  .text-gray-600 {
+    color: #CCCCCC !important;
+  }
+
+  .text-gray-700 {
+    color: #BBBBBB !important;
+  }
+
+  .text-gray-200 {
+    color: rgba(255, 255, 255, 0.9) !important;
+  }
+
+  .text-sky-600,
+  .hover\:text-sky-600:hover {
+    color: #00ADB5 !important;
+  }
+
+  .text-blue-900 {
+    color: #222831 !important;
+  }
+
+  .text-sky-700 {
+    color: #00797A !important;
+  }
+
+  .hover\:text-sky-700:hover {
+    color: #00797A !important;
+  }
+
+  .from-blue-900 {
+    --tw-gradient-from: #222831 !important;
+  }
+
+  .from-blue-900\/90 {
+    --tw-gradient-from: rgba(34, 40, 49, 0.9) !important;
+  }
+
+  .from-blue-900\/80 {
+    --tw-gradient-from: rgba(34, 40, 49, 0.8) !important;
+  }
+
+  .bg-gradient-to-br.from-blue-900 {
+    --tw-gradient-from: #222831 !important;
+  }
+
+  .bg-gradient-to-br.via-sky-800,
+  .bg-gradient-to-br.via-blue-800,
+  .via-blue-900 {
+    --tw-gradient-via: #393E46 !important;
+  }
+
+  .via-blue-900\/40 {
+    --tw-gradient-via: rgba(57, 62, 70, 0.4) !important;
+  }
+
+  .bg-gradient-to-br.to-blue-900,
+  .to-blue-900 {
+    --tw-gradient-to: #222831 !important;
+  }
+
+  .bg-gradient-to-br.to-sky-900 {
+    --tw-gradient-to: #393E46 !important;
+  }
+
+  .bg-gradient-to-br.from-sky-50 {
+    --tw-gradient-from: #EEEEEE !important;
+  }
+
+  .bg-gradient-to-br.from-blue-50 {
+    --tw-gradient-from: #EEEEEE !important;
+  }
+
+  .bg-gradient-to-br.to-sky-50 {
+    --tw-gradient-to: #D9D9D9 !important;
+  }
+
+  .bg-gradient-to-br.to-blue-50 {
+    --tw-gradient-to: #D9D9D9 !important;
+  }
+
+  .bg-gradient-to-br.from-sky-500 {
+    --tw-gradient-from: #00ADB5 !important;
+  }
+
+  .bg-gradient-to-br.to-blue-600 {
+    --tw-gradient-to: #393E46 !important;
+  }
+
+  .bg-gradient-to-br.to-sky-800 {
+    --tw-gradient-to: #393E46 !important;
+  }
+
+  .bg-gradient-to-r.from-blue-500 {
+    --tw-gradient-from: #00ADB5 !important;
+  }
+
+  .bg-gradient-to-r.to-sky-600 {
+    --tw-gradient-to: #393E46 !important;
+  }
+
+  .from-sky-50 {
+    --tw-gradient-from: #EEEEEE !important;
+  }
+
+  .to-blue-50 {
+    --tw-gradient-to: #EEEEEE !important;
+  }
+
+  .bg-gradient-to-r.from-orange-500 {
+    --tw-gradient-from: #00ADB5 !important;
+  }
+
+  .bg-gradient-to-r.to-orange-600 {
+    --tw-gradient-to: #00797A !important;
+  }
+
+  .bg-gradient-to-br.from-yellow-400 {
+    --tw-gradient-from: #00ADB5 !important;
+  }
+
+  .bg-gradient-to-r.from-yellow-400 {
+    --tw-gradient-from: #00ADB5 !important;
+  }
+
+  .bg-gradient-to-br.to-orange-500 {
+    --tw-gradient-to: #393E46 !important;
+  }
+
+  .bg-gradient-to-r.to-orange-500 {
+    --tw-gradient-to: #393E46 !important;
+  }
+
+  .border-orange-400\/30 {
+    border-color: rgba(0, 173, 181, 0.3) !important;
+  }
+
+  .hover\:from-sky-600:hover {
+    --tw-gradient-from: #00ADB5 !important;
+  }
+
+  .hover\:to-blue-700:hover {
+    --tw-gradient-to: #222831 !important;
+  }
+
+  .hover\:from-orange-600:hover {
+    --tw-gradient-from: #00797A !important;
+  }
+
+  .hover\:to-orange-700:hover {
+    --tw-gradient-to: #005F65 !important;
+  }
+
+  .focus\:ring-sky-500:focus {
+    --tw-ring-color: rgba(0, 173, 181, 0.5) !important;
+  }
+
+  .bg-orange-500\/20 {
+    background-color: rgba(0, 173, 181, 0.2) !important;
+  }
+
+  .text-orange-300 {
+    color: #7DE6ED !important;
+  }
+
+  .text-orange-600 {
+    color: #00ADB5 !important;
+  }
+
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /**
+  * Default typography styles for HTML elements (h1-h4, p, label, button, input).
+  * These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
+  */
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  p {
+    color: #EEEEEE !important;
+    line-height: 1.8;
+  }
+
+  :is(.bg-white, .bg-slate-50, .bg-slate-100, .bg-gray-50, .bg-gray-100, .bg-blue-50, .bg-sky-50, .bg-[#EEEEEE], .bg-[#FFFFFF], .bg-[#ffffff], .bg-[#F8FAFC], .bg-[#f8fafc]) p {
+    color: #222831 !important;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}
